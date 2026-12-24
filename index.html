@@ -4,6 +4,52 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="theme-color" content="#101d20">
+  <title>Navidad | Jesús Adolfo</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <canvas id="snow" aria-hidden="true"></canvas>
+
+  <main class="scene">
+    <div class="card-wrap" id="cardWrap">
+      <article class="card" id="card" aria-label="Tarjeta navideña para una amiga">
+        <div class="card-front">
+          <span class="corner corner-tl" aria-hidden="true"></span>
+          <span class="corner corner-br" aria-hidden="true"></span>
+
+          <div class="family-mark" aria-hidden="true">J</div>
+          <h1>Feliz<span>Navidad</span></h1>
+
+          <div class="ornament" aria-hidden="true">✦</div>
+          <p class="front-note">Que estas fiestas te llenen de calma, alegría y momentos muy especiales.</p>
+
+          <button class="open-card" id="openCard" type="button" aria-expanded="false">
+            <span>abrir</span>
+          </button>
+        </div>
+
+        <div class="card-inside" aria-hidden="true" id="cardInside">
+          <p class="inside-kicker">Para una amiga muy especial</p>
+          <h2>Que esta Navidad<br>te abrace con alegría</h2>
+          <div class="divider" aria-hidden="true"></div>
+          <p class="wish">Querida amiga, en estas fiestas quiero desearte mucha paz, buenos momentos y razones sinceras para sonreír. Gracias por tu amistad y por esas conversaciones y recuerdos que hacen más especiales los días. Que el año que viene te reciba con nuevos sueños cumplidos, mucha luz y personas que sepan valorar todo lo bonito que tienes.</p>
+          <p class="signature">Con cariño,<strong>Jesús Adolfo</strong></p>
+          <button class="close-card" id="closeCard" type="button">cerrar tarjeta</button>
+        </div>
+      </article>
+    </div>
+
+    <p class="hint" id="hint">Selecciona el sello para descubrir el mensaje</p>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html><!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#101d20">
   <title>Navidad | Familia Fonseca Ayure</title>
   <link rel="stylesheet" href="styles.css">
 </head>
